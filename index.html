@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List New</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="container">
+        <h1>Todo List</h1>
+        <div id="wrapper">
+          <input type="text" placeholder="Add a todo..." />
+          <input type="date" id="due-date" />
+          <button id="add-btn">+</button>
+        </div>
+        <div class="filter-section">
+          <div class="filter-dropdown">
+            <select id="status-filter">
+              <option value="all">FILTER</option>
+              <option value="all">SHOW ALL</option>
+              <option value="todo">TO DO</option>
+              <option value="done">DONE</option>
+              <option value="late">LATE</option>
+            </select>
+          </div>
+          <button id="delete-all">DELETE ALL</button>
+        </div>
+        <div class="table-header">
+          <div>TASK</div>
+          <div>DUE DATE</div>
+          <div>STATUS</div>
+          <div>ACTIONS</div>
+        </div>
+        <div id="tasks">
+          <div class="no-task">No task found</div>
+        </div>
+      </div>
+      <p id="error">Input cannot be empty!</p>
+      <script src="JS/script.js"></script>
+    </div>
+  </body>
+</html>
